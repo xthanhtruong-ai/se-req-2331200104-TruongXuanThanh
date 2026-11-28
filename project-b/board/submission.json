@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:32:32.389Z",
+  "savedAt": "2026-11-28T08:33:33.639Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -22,6 +22,16 @@
       "id": "aee84e0a-f80d-4090-92dc-a1faf3408a37",
       "title": "US001 - Verify .edu email",
       "description": "As a Student, I want to verify my .edu email before using the marketplace, so that the marketplace is limited to the university community.\nAcceptance criteria:  \n- A user cannot publish a listing before verifying an accepted .edu email.\n- An email outside the accepted domain list is rejected with an explanation.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "d8361e3e-381c-438a-81d6-a2dd95184dd6",
+      "title": "US002 - Scan a textbook barcode",
+      "description": "As a Student seller, I want to scan a textbook barcode, so that I do not need to type its ISBN and title manually.\nAcceptance criteria:  \n- A recognized barcode fills in the matching ISBN and title.\n- If the barcode is not recognized, the user can enter the details manually.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
