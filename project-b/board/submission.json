@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:35:38.133Z",
+  "savedAt": "2026-11-28T08:36:36.018Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -65,6 +65,36 @@
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "63e71c90-e258-46f8-8b58-029f74b763f5",
+      "title": "NFR Epic 1: Identity security: Only users who verify ownership of an accepted .edu",
+      "description": "Identity security: Only users who verify ownership of an accepted .edu email can create listings or contact sellers.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4160dcfa-b930-488f-8f0c-17b6fc9c91c6",
+      "title": "NFR Epic 2: Physical safety: Chat for an in-person exchange is available only afte",
+      "description": "Physical safety: Chat for an in-person exchange is available only after selecting an active, approved Safe Exchange Zone.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "57d7d6b2-d623-4758-8f7e-f910b7efcaf5",
+      "title": "NFR Epic 3: Usability: Barcode lookup returns book details within 3 seconds when t",
+      "description": "Usability: Barcode lookup returns book details within 3 seconds when the catalog is available. Users can enter book details manually if scanning fails.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
