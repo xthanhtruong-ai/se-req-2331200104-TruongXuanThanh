@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:38:42.417Z",
+  "savedAt": "2026-11-28T08:39:29.908Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "“Instantly” marking an item as Sold Out does not define how quickly the status must appear to students or which system owns the authoritative item status. The update time and behavior during a connection failure need to be specified.",
-    "ambiguity2": "",
+    "ambiguity2": "The requirement says the kitchen display must work offline for at least 10 minutes, but it does not define which actions remain available, how orders are stored, or how duplicate and conflicting updates are handled after reconnection.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
