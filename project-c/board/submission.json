@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:43:07.887Z",
+  "savedAt": "2026-11-28T08:43:46.679Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -42,6 +42,16 @@
       "id": "52152ba3-7304-4def-bcea-49a34a50e7f1",
       "title": "US003 - Mark a menu item Sold Out",
       "description": "As a Chef, I want to mark a menu item as Sold Out, so that students cannot order an unavailable item.\nAcceptance criteria:  \n- Only authorized staff can change an item’s availability.\n- After the update is received, new orders for that item are rejected.\n- The student menu shows the Sold Out status within the agreed online update target.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "e87d20dd-7f0e-4195-9994-455b6800b7ba",
+      "title": "US004 - Keep kitchen display available offline",
+      "description": "As a Kitchen Staff member, I want the kitchen display to keep operating during a network outage, so that staff can continue handling queued orders.\nAcceptance criteria:  \n- The display remains usable for at least 10 minutes without internet.\n- It shows an offline indicator and preserves queued changes locally.\n- After reconnection, queued orders sync without loss or duplication.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
