@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:28:41.881Z",
+  "savedAt": "2026-11-28T08:29:59.774Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -101,7 +101,7 @@
   ],
   "analysis": {
     "ambiguity1": "“A valid .edu email” does not specify how email ownership is verified, which .edu domains are accepted, or what happens when a student graduates or loses access to the email. The account eligibility and verification rules need to be defined.",
-    "ambiguity2": "",
+    "ambiguity2": "The auction feature does not define the starting price, minimum bid increment, closing time, or how the winner is determined. Without these rules, sellers and bidders may not know how an auction ends.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
