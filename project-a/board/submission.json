@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:18:00.414Z",
+  "savedAt": "2026-11-28T08:18:59.416Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -22,8 +22,8 @@
     "ambiguity1": "The phrase “stop them from even asking” does not define what the system should block or what feedback it should provide. It should clarify whether students may view a course, add it to a draft roadmap, or register for it, and how missing prerequisites are shown.",
     "ambiguity2": "“Special permission” is not defined. The requirement should identify who can grant an exception, which prerequisites can be overridden, what reason or evidence is required, and whether the exception expires.",
     "conflictSolution": "The Registrar wants students blocked from adding full courses, while the Advising Head wants students to plan four years ahead when future capacity is unknown. Separate planning from enrollment: allow future courses with “capacity unknown” status, but block enrollment in a course confirmed full. Recheck capacity when registration opens. Only authorized advisors may override prerequisites, and each override must include a reason and an audit record.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Privacy and security: A student can access only their own roadmap. Advisors can access roadmaps only for assigned advisees.",
+    "nfr2": "Auditability: Every prerequisite override records the advisor, student, course, timestamp, reason, and decision. Audit records cannot be edited through the user interface.",
+    "nfr3": "Data freshness: For currently offered courses, seat availability is no more than 60 seconds old. If synchronization fails, the status is marked as stale."
   }
 }
