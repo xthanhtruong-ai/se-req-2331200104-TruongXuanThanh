@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:39:29.908Z",
+  "savedAt": "2026-11-28T08:40:04.201Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "“Instantly” marking an item as Sold Out does not define how quickly the status must appear to students or which system owns the authoritative item status. The update time and behavior during a connection failure need to be specified.",
     "ambiguity2": "The requirement says the kitchen display must work offline for at least 10 minutes, but it does not define which actions remain available, how orders are stored, or how duplicate and conflicting updates are handled after reconnection.",
-    "conflictSolution": "",
+    "conflictSolution": "Potential conflict inferred from the notes: the Chef needs Sold Out changes to stop new orders quickly, while the kitchen display may be disconnected and sync only after the connection returns. Define an offline policy: keep a local queue with unique order IDs, clearly mark data as stale, and do not confirm an order for an item whose availability cannot be verified. After reconnection, sync changes without creating duplicate orders. When online, agree on a measurable Sold Out update target.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
