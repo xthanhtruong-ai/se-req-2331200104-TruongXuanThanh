@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:33:33.639Z",
+  "savedAt": "2026-11-28T08:34:57.987Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -32,6 +32,26 @@
       "id": "d8361e3e-381c-438a-81d6-a2dd95184dd6",
       "title": "US002 - Scan a textbook barcode",
       "description": "As a Student seller, I want to scan a textbook barcode, so that I do not need to type its ISBN and title manually.\nAcceptance criteria:  \n- A recognized barcode fills in the matching ISBN and title.\n- If the barcode is not recognized, the user can enter the details manually.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "6b636831-029d-4b66-be28-2ad64b773c53",
+      "title": "US003 - Choose a listing price method",
+      "description": "As a Student seller, I want to list an item at a fixed price or as an auction, so that I can choose how to sell it.\nAcceptance criteria:  \n- The seller must choose one pricing method.\n- A fixed-price listing requires a price greater than zero.\n- An auction requires a starting price and closing time; bids below the current valid bid are rejected.\n- The app does not collect payment.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "fd9c9604-8ba5-4018-adb2-8adae1f640e3",
+      "title": "US004 - Select a Safe Exchange Zone",
+      "description": "As a Student buyer or seller, I want to select an approved Safe Exchange Zone before chatting about an in-person exchange, so that both users agree on a safe location.\nAcceptance criteria:  \n- Chat remains disabled until an active zone is selected.\n- Inactive zones cannot be selected.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
