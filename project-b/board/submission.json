@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:30:35.993Z",
+  "savedAt": "2026-11-28T08:31:18.014Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -103,8 +103,8 @@
     "ambiguity1": "“A valid .edu email” does not specify how email ownership is verified, which .edu domains are accepted, or what happens when a student graduates or loses access to the email. The account eligibility and verification rules need to be defined.",
     "ambiguity2": "The auction feature does not define the starting price, minimum bid increment, closing time, or how the winner is determined. Without these rules, sellers and bidders may not know how an auction ends.",
     "conflictSolution": "The Legal Team prohibits the app from processing payments, while the Student Union wants to collect a 2% transaction fee. For the MVP, do not process payments or collect a transaction fee in the app. Students may arrange payment externally. Reconsider the fee only after legal approval and an approved third-party payment arrangement are in place.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Identity security: Only users who verify ownership of an accepted .edu email can create listings or contact sellers.",
+    "nfr2": "Physical safety: Chat for an in-person exchange is available only after selecting an active, approved Safe Exchange Zone.",
+    "nfr3": "Usability: Barcode lookup returns book details within 3 seconds when the catalog is available. Users can enter book details manually if scanning fails."
   }
 }
