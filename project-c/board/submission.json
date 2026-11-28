@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:40:41.483Z",
+  "savedAt": "2026-11-28T08:41:41.217Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "108e9413-56ab-40b7-a747-ed9fec09f3ed",
+      "title": "US001 - Filter menu by peanuts",
+      "description": "As a Student with a nut allergy, I want to filter the menu to verified peanut-free items, so that I can avoid items containing peanuts.\nAcceptance criteria:  \n- The No Peanuts filter hides items marked as containing peanuts.\n- Items with unknown allergen data are excluded or marked as unverified.\n- If no items match, the app shows an empty-state message.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "“Instantly” marking an item as Sold Out does not define how quickly the status must appear to students or which system owns the authoritative item status. The update time and behavior during a connection failure need to be specified.",
     "ambiguity2": "The requirement says the kitchen display must work offline for at least 10 minutes, but it does not define which actions remain available, how orders are stored, or how duplicate and conflicting updates are handled after reconnection.",
