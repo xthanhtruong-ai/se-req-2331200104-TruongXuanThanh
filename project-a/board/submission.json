@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:22:54.737Z",
+  "savedAt": "2026-11-28T08:23:38.789Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -52,6 +52,16 @@
       "id": "7564258f-5fac-4c6a-a21f-de28436f1734",
       "title": "US004 - Record an advisor override",
       "description": "As an Advisor, I want to override a prerequisite for an authorized exception, so that I can support a student with approved permission.\nAcceptance criteria:  \n- Only an advisor with override permission can submit an override.\n- The advisor must enter a reason.\n- The system records the advisor, student, course, time, and reason.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "246561a0-75d3-44d9-913d-7309fa08bd1e",
+      "title": "US005 - Protect student roadmaps",
+      "description": "As a Student, I want only me and my assigned advisor to view my roadmap, so that my academic information remains private.\nAcceptance criteria:  \n- A student cannot view another student’s roadmap by changing a URL or identifier.\n- The assigned advisor can view the roadmap; an unassigned advisor is denied.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
