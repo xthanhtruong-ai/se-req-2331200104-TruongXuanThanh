@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:20:18.757Z",
+  "savedAt": "2026-11-28T08:21:17.629Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -22,6 +22,16 @@
       "id": "43fd4008-1d71-4e00-8058-8134efa170c7",
       "title": "US001 - Validate prerequisites",
       "description": "As a Student, I want prerequisite validation before adding a course to my roadmap, so that my plan includes courses I am eligible to take.\nAcceptance criteria:  \n- Given all prerequisites are complete, when I add the course, it appears in my roadmap.\n- Given prerequisites are missing, the system blocks the action and lists the missing courses.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "fc1e3fc3-feee-4a90-87b1-30fc27f05e93",
+      "title": "US002 - Plan courses on a calendar",
+      "description": "As a Student, I want to drag courses onto a calendar and see time conflicts and an 8:00 AM warning, so that I can build a workable timetable.\nAcceptance criteria:  \n- A course with an overlapping time is marked as a conflict.\n- A course starting at 8:00 AM shows an early-start warning.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
