@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:31:18.014Z",
+  "savedAt": "2026-11-28T08:32:32.389Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -19,82 +19,12 @@
   ],
   "tickets": [
     {
-      "id": "43fd4008-1d71-4e00-8058-8134efa170c7",
-      "title": "US001 - Validate prerequisites",
-      "description": "As a Student, I want prerequisite validation before adding a course to my roadmap, so that my plan includes courses I am eligible to take.\nAcceptance criteria:  \n- Given all prerequisites are complete, when I add the course, it appears in my roadmap.\n- Given prerequisites are missing, the system blocks the action and lists the missing courses.",
+      "id": "aee84e0a-f80d-4090-92dc-a1faf3408a37",
+      "title": "US001 - Verify .edu email",
+      "description": "As a Student, I want to verify my .edu email before using the marketplace, so that the marketplace is limited to the university community.\nAcceptance criteria:  \n- A user cannot publish a listing before verifying an accepted .edu email.\n- An email outside the accepted domain list is rejected with an explanation.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "fc1e3fc3-feee-4a90-87b1-30fc27f05e93",
-      "title": "US002 - Plan courses on a calendar",
-      "description": "As a Student, I want to drag courses onto a calendar and see time conflicts and an 8:00 AM warning, so that I can build a workable timetable.\nAcceptance criteria:  \n- A course with an overlapping time is marked as a conflict.\n- A course starting at 8:00 AM shows an early-start warning.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "edaf04b4-7ca2-4d55-af2e-596b4345890a",
-      "title": "US003 - Plan future course terms",
-      "description": "As a Student, I want to add courses to future terms when seat availability is unknown, so that I can plan my degree in advance.\nAcceptance criteria:  \n- A future course with unknown capacity can be added with an “Unknown” status.\n- A course confirmed full cannot be used to complete enrollment.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "7564258f-5fac-4c6a-a21f-de28436f1734",
-      "title": "US004 - Record an advisor override",
-      "description": "As an Advisor, I want to override a prerequisite for an authorized exception, so that I can support a student with approved permission.\nAcceptance criteria:  \n- Only an advisor with override permission can submit an override.\n- The advisor must enter a reason.\n- The system records the advisor, student, course, time, and reason.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "246561a0-75d3-44d9-913d-7309fa08bd1e",
-      "title": "US005 - Protect student roadmaps",
-      "description": "As a Student, I want only me and my assigned advisor to view my roadmap, so that my academic information remains private.\nAcceptance criteria:  \n- A student cannot view another student’s roadmap by changing a URL or identifier.\n- The assigned advisor can view the roadmap; an unassigned advisor is denied.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "c3daf63e-3ba8-4629-ba2e-154c4ad222da",
-      "title": "NFR Epic 1: Privacy and security: A student can access only their own roadmap. Adv",
-      "description": "Privacy and security: A student can access only their own roadmap. Advisors can access roadmaps only for assigned advisees.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "9de0eee5-87cf-481c-a906-480751a77f75",
-      "title": "NFR Epic 2: Auditability: Every prerequisite override records the advisor, student",
-      "description": "Auditability: Every prerequisite override records the advisor, student, course, timestamp, reason, and decision. Audit records cannot be edited through the user interface.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "89353041-e0fc-476f-80fe-762b94492470",
-      "title": "NFR Epic 3: Data freshness: For currently offered courses, seat availability is no",
-      "description": "Data freshness: For currently offered courses, seat availability is no more than 60 seconds old. If synchronization fails, the status is marked as stale.",
-      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
-      "status": "todo",
-      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
