@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:21:17.629Z",
+  "savedAt": "2026-11-28T08:22:04.231Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -32,6 +32,16 @@
       "id": "fc1e3fc3-feee-4a90-87b1-30fc27f05e93",
       "title": "US002 - Plan courses on a calendar",
       "description": "As a Student, I want to drag courses onto a calendar and see time conflicts and an 8:00 AM warning, so that I can build a workable timetable.\nAcceptance criteria:  \n- A course with an overlapping time is marked as a conflict.\n- A course starting at 8:00 AM shows an early-start warning.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "edaf04b4-7ca2-4d55-af2e-596b4345890a",
+      "title": "US003 - Plan future course terms",
+      "description": "As a Student, I want to add courses to future terms when seat availability is unknown, so that I can plan my degree in advance.\nAcceptance criteria:  \n- A future course with unknown capacity can be added with an “Unknown” status.\n- A course confirmed full cannot be used to complete enrollment.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
