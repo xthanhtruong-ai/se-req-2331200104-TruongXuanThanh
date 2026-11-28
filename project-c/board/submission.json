@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:43:46.679Z",
+  "savedAt": "2026-11-28T08:44:31.824Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -52,6 +52,16 @@
       "id": "e87d20dd-7f0e-4195-9994-455b6800b7ba",
       "title": "US004 - Keep kitchen display available offline",
       "description": "As a Kitchen Staff member, I want the kitchen display to keep operating during a network outage, so that staff can continue handling queued orders.\nAcceptance criteria:  \n- The display remains usable for at least 10 minutes without internet.\n- It shows an offline indicator and preserves queued changes locally.\n- After reconnection, queued orders sync without loss or duplication.",
+      "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3a53347c-d843-4156-b1b1-5577414a8406",
+      "title": "US005 - Receive daily special notifications",
+      "description": "As a Student, I want to receive the daily-special notification at 11:30 AM when I opt in, so that I can learn about available discounts.\nAcceptance criteria:  \n- Only opted-in students receive the notification.\n- A student who opts out receives no further promotional notifications.\n- The app uses the agreed campus time zone for 11:30 AM.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
