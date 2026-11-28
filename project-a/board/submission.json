@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T08:14:10.536Z",
+  "groups": [
+    {
+      "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "483e20ba-e3e4-4844-b662-6f2d7f674898",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "9e21bbe9-8cb9-430b-87d6-358b226fa886",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The phrase “stop them from even asking” does not define what the system should block or what feedback it should provide. It should clarify whether students may view a course, add it to a draft roadmap, or register for it, and how missing prerequisites are shown.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
