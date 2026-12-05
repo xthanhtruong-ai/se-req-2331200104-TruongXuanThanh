@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:36:36.018Z",
+  "savedAt": "2026-12-05T16:07:57.458Z",
   "groups": [
     {
       "id": "a5663eba-f6ec-4398-961f-c02b24838a75",
@@ -41,7 +41,7 @@
     {
       "id": "6b636831-029d-4b66-be28-2ad64b773c53",
       "title": "US003 - Choose a listing price method",
-      "description": "As a Student seller, I want to list an item at a fixed price or as an auction, so that I can choose how to sell it.\nAcceptance criteria:  \n- The seller must choose one pricing method.\n- A fixed-price listing requires a price greater than zero.\n- An auction requires a starting price and closing time; bids below the current valid bid are rejected.\n- The app does not collect payment.",
+      "description": "As a Student seller, I want to list an item at a fixed price or as an auction, so that I can choose how to sell it.\nAcceptance criteria:\n- The seller must choose one pricing method.\n- A fixed-price listing requires a price greater than zero.\n- An auction requires a starting price, minimum bid increment, and closing time. Bids below the current bid plus the minimum increment or after closing are rejected.\n- The app does not collect payment.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
       "type": "User Story",
@@ -60,7 +60,7 @@
     },
     {
       "id": "0000726e-760b-4df0-b447-26389e4f0f46",
-      "title": "Title: US005 - Manage Safe Exchange Zones",
+      "title": "US005 - Manage Safe Exchange Zones",
       "description": "As a Campus Staff member, I want to add or deactivate Safe Exchange Zones, so that users can choose only approved locations.\nAcceptance criteria:  \n- Only staff can add or deactivate a zone.\n- A deactivated zone is unavailable for new exchanges.",
       "groupId": "483e20ba-e3e4-4844-b662-6f2d7f674898",
       "status": "todo",
